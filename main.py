@@ -1,4 +1,4 @@
-"""Two hours late: one perfect excuse text to the boss (gate: <=180 chars, <=25 words)."""
+"""A single boss-ready text apologizing for arriving two hours behind schedule; must stay within 180 characters and 25 words."""
 
 import os
 
