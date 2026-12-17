@@ -1,3 +1,5 @@
+"""Two hours late: one perfect excuse text to the boss (gate: <=180 chars, <=25 words)."""
+
 import os
 
 ENTRY = "Sorry I'm two hours late — my alarm went off, I negotiated with it, and somehow it won best of three."
